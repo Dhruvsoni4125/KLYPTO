@@ -1,0 +1,4 @@
+Total Trades: 2106
+Outlier Count: 32
+Average Return per Trade: 0.0040%
+Standard Deviation: 0.0480%
